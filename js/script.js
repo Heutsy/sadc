@@ -50,7 +50,8 @@ function setLanguage(lang) {
 
 // ----------------------------
 
-document.querySelector('.adhesion-form').addEventListener('submit', function(e) {
+const adhesionForm = document.querySelector('.adhesion-form');
+if (adhesionForm) adhesionForm.addEventListener('submit', function(e) {
     e.preventDefault();
 
     const { jsPDF } = window.jspdf;
@@ -197,7 +198,8 @@ document.querySelector('.adhesion-form').addEventListener('submit', function(e) 
 });
 
 
-document.getElementById("btnSendMail").onclick = function() {
+const btnSendMail = document.getElementById("btnSendMail");
+if (btnSendMail) btnSendMail.onclick = function() {
     const formData = new FormData(document.querySelector('.adhesion-form'));
     const nomCandidat = formData.get('nom') || "Candidat";
     const emailCandidat = formData.get('email') || "";
