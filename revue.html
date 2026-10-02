@@ -211,6 +211,9 @@
         .rq-president-line { color: #fff; font-size: 0.95rem; margin: 0; }
         .rq-president-line span { color: #FFD700; font-weight: 600; }
         html[dir="rtl"] .rq-name-list { padding-left: 0; padding-right: 20px; }
+        .rq-comite-item.rq-wide { grid-column: 1 / -1; }
+        .rq-members-label { color: #ccc; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.5px; margin: 14px 0 6px; padding-top: 10px; border-top: 1px dashed rgba(255,215,0,0.2); }
+        .rq-comite-item.rq-wide .rq-name-list li { margin-bottom: 6px; line-height: 1.45; }
 
         /* --- Colonne latérale --- */
         .rq-side-block {
@@ -537,21 +540,17 @@
                                     <li>Béhibro Jean-Jaurès KOUASSI</li>
                                 </ul>
                             </div>
-                            <div class="rq-comite-item">
+                            <div class="rq-comite-item rq-wide">
                                 <span class="role" data-i18n="rc-comite-scientifique-title">Comité Scientifique</span>
-                                <ul class="rq-name-list">
-                                    <li>Alioune SALL</li>
-                                    <!-- <li>Béhibro Jean-Jaurès KOUASSI</li> -->
-                                </ul>
-                                <!-- <p class="rq-president-line"></p> -->
+                                <p class="rq-president-line"><span data-i18n="rc-comite-president-label" style="color: #ccc;">Président :</span> Alioune SALL</p>
+                                <p class="rq-members-label" data-i18n="rc-comite-membres-label">Membres</p>
+                                <ul class="rq-name-list" id="rq-sci-members"></ul>
                             </div>
-                            <div class="rq-comite-item">
+                            <div class="rq-comite-item rq-wide">
                                 <span class="role" data-i18n="rc-comite-redaction-title">Comité de Rédaction</span>
-                                <ul class="rq-name-list">
-                                    <li>Karim ZAOUAQ</li>
-                                    <!-- <li>Béhibro Jean-Jaurès KOUASSI</li> -->
-                                </ul>
-                                <p class="rq-president-line"></p>
+                                <p class="rq-president-line"><span data-i18n="rc-comite-president-label" style="color: #ccc;">Président :</span> Karim ZAOUAQ</p>
+                                <p class="rq-members-label" data-i18n="rc-comite-membres-label">Membres</p>
+                                <ul class="rq-name-list" id="rq-red-members"></ul>
                             </div>
                         </div>
                     </div>
@@ -798,6 +797,76 @@
             "rc-comite-scientifique-title": "Comité Scientifique",
             "rc-comite-redaction-title": "Comité de Rédaction",
             "rc-comite-president-label": "Président :",
+            "rc-comite-membres-label": "Membres",
+            "_titres": {
+                "Pr": "Pr.",
+                "Pre": "Pre",
+                "Dr": "Dr.",
+                "Dre": "Dre",
+                "M": "M."
+            },
+            "_pays": {
+                "co": "Colombie",
+                "fr": "France",
+                "tn": "Tunisie",
+                "cm": "Cameroun",
+                "bj": "Bénin",
+                "de": "Allemagne",
+                "ma": "Maroc",
+                "ug": "Ouganda",
+                "es": "Espagne",
+                "bf": "Burkina-Faso",
+                "ca": "Canada",
+                "it": "Italie",
+                "ml": "Mali",
+                "ke": "Kenya",
+                "sn": "Sénégal",
+                "tz": "Tanzanie"
+            },
+            "_details": {
+                "rosario": "Universidad del Rosario",
+                "paris1": "Université Paris 1 Panthéon-Sorbonne",
+                "toulouse": "Université Toulouse-Capitole",
+                "carthage": "Université de Carthage",
+                "cotedazur": "Université Côte d’Azur",
+                "rennes1": "Université de Rennes 1",
+                "lyon3": "Université Jean Moulin Lyon 3",
+                "ngaoundere": "Université de Ngaoundéré",
+                "abomey": "Université d’Abomey-Calavi",
+                "dschang": "Université de Dschang",
+                "zwickau": "University of applied sciences Zwickau",
+                "mohammed5": "Université Mohammed V de Rabat",
+                "poitiers": "Université de Poitiers",
+                "lorraine": "Université de Lorraine",
+                "bourgogne": "Université Bourgogne-Europe",
+                "avignon": "Avignon-Université",
+                "katende": "Cofondateur et associé principal du cabinet Katende, Ssempebwa Advocates",
+                "ceu": "Universidad CEU San Pablo",
+                "zongo": "Université Norbert ZONGO",
+                "uqam": "Université du Québec à Montréal",
+                "pavia": "Università di Pavia",
+                "sankara": "Université Thomas SANKARA",
+                "yaounde2": "Université de Yaoundé II",
+                "douala": "Université de Douala",
+                "kurukanfuga": "Université Kurukanfuga de Bamako",
+                "sorbonnenord": "Université Sorbonne Paris Nord",
+                "unchk": "Université Numérique Cheikh Hamidou Kane",
+                "ealsoc": "East African Law Society",
+                "supremeKE": "Supreme Court of Kenya",
+                "cdiia": "Centre de droit international et d’intégration africaine",
+                "vip": "Chercheur associé Laboratoire VIP, Université Paris-Saclay",
+                "ater": "ATER",
+                "chargee": "Chargée de cours",
+                "ensch": "Enseignant-chercheur",
+                "maitreass": "Maître-assistant CAMES",
+                "chercheur": "Chercheur",
+                "doctorant": "Doctorant",
+                "avocatParis": "Avocat au Barreau de Paris",
+                "avocatNice": "Avocat au Barreau de Nice",
+                "registrar": "Registrar",
+                "dg": "Directeur général",
+                "consultant": "Consultant et Spécialiste des Systèmes commerciaux et Politiques publiques comparés"
+            },
 
             "rc-side-dernier-numero": "Dernier numéro",
             "rc-side-explorer": "Explorer",
@@ -892,6 +961,76 @@
             "rc-comite-scientifique-title": "Scientific Committee",
             "rc-comite-redaction-title": "Editorial Board",
             "rc-comite-president-label": "President:",
+            "rc-comite-membres-label": "Members",
+            "_titres": {
+                "Pr": "Prof.",
+                "Pre": "Prof.",
+                "Dr": "Dr.",
+                "Dre": "Dr.",
+                "M": "Mr."
+            },
+            "_pays": {
+                "co": "Colombia",
+                "fr": "France",
+                "tn": "Tunisia",
+                "cm": "Cameroon",
+                "bj": "Benin",
+                "de": "Germany",
+                "ma": "Morocco",
+                "ug": "Uganda",
+                "es": "Spain",
+                "bf": "Burkina Faso",
+                "ca": "Canada",
+                "it": "Italy",
+                "ml": "Mali",
+                "ke": "Kenya",
+                "sn": "Senegal",
+                "tz": "Tanzania"
+            },
+            "_details": {
+                "rosario": "Universidad del Rosario",
+                "paris1": "Paris 1 Panthéon-Sorbonne University",
+                "toulouse": "Toulouse Capitole University",
+                "carthage": "University of Carthage",
+                "cotedazur": "Côte d’Azur University",
+                "rennes1": "University of Rennes 1",
+                "lyon3": "Jean Moulin Lyon 3 University",
+                "ngaoundere": "University of Ngaoundéré",
+                "abomey": "University of Abomey-Calavi",
+                "dschang": "University of Dschang",
+                "zwickau": "Zwickau University of Applied Sciences",
+                "mohammed5": "Mohammed V University of Rabat",
+                "poitiers": "University of Poitiers",
+                "lorraine": "University of Lorraine",
+                "bourgogne": "Bourgogne-Europe University",
+                "avignon": "Avignon University",
+                "katende": "Co-founding and Senior Partner of Katende, Ssempebwa Advocates",
+                "ceu": "Universidad CEU San Pablo",
+                "zongo": "Norbert Zongo University",
+                "uqam": "University of Quebec in Montreal",
+                "pavia": "University of Pavia",
+                "sankara": "Thomas Sankara University",
+                "yaounde2": "University of Yaoundé II",
+                "douala": "University of Douala",
+                "kurukanfuga": "Kurukanfuga University of Bamako",
+                "sorbonnenord": "Sorbonne Paris Nord University",
+                "unchk": "Cheikh Hamidou Kane Digital University",
+                "ealsoc": "East African Law Society",
+                "supremeKE": "Supreme Court of Kenya",
+                "cdiia": "Centre for International Law and African Integration",
+                "vip": "Associate Researcher, VIP Laboratory, Paris-Saclay University",
+                "ater": "Temporary Teaching and Research Fellow (ATER)",
+                "chargee": "Lecturer",
+                "ensch": "Lecturer-researcher",
+                "maitreass": "CAMES Assistant Professor",
+                "chercheur": "Researcher",
+                "doctorant": "Doctoral candidate",
+                "avocatParis": "Lawyer at the Paris Bar",
+                "avocatNice": "Lawyer at the Nice Bar",
+                "registrar": "Registrar",
+                "dg": "Director General",
+                "consultant": "Consultant and Specialist in Comparative Trade Systems and Public Policy"
+            },
 
             "rc-side-dernier-numero": "Latest issue",
             "rc-side-explorer": "Explore",
@@ -986,6 +1125,76 @@
             "rc-comite-scientifique-title": "Kamati ya Kisayansi",
             "rc-comite-redaction-title": "Bodi ya Uhariri",
             "rc-comite-president-label": "Mwenyekiti:",
+            "rc-comite-membres-label": "Wanachama",
+            "_titres": {
+                "Pr": "Prof.",
+                "Pre": "Prof.",
+                "Dr": "Dkt.",
+                "Dre": "Dkt.",
+                "M": "Bw."
+            },
+            "_pays": {
+                "co": "Kolombia",
+                "fr": "Ufaransa",
+                "tn": "Tunisia",
+                "cm": "Kameruni",
+                "bj": "Benin",
+                "de": "Ujerumani",
+                "ma": "Moroko",
+                "ug": "Uganda",
+                "es": "Uhispania",
+                "bf": "Burkina Faso",
+                "ca": "Kanada",
+                "it": "Italia",
+                "ml": "Mali",
+                "ke": "Kenya",
+                "sn": "Senegali",
+                "tz": "Tanzania"
+            },
+            "_details": {
+                "rosario": "Universidad del Rosario",
+                "paris1": "Chuo Kikuu cha Paris 1 Panthéon-Sorbonne",
+                "toulouse": "Chuo Kikuu cha Toulouse-Capitole",
+                "carthage": "Chuo Kikuu cha Carthage",
+                "cotedazur": "Chuo Kikuu cha Côte d’Azur",
+                "rennes1": "Chuo Kikuu cha Rennes 1",
+                "lyon3": "Chuo Kikuu cha Jean Moulin Lyon 3",
+                "ngaoundere": "Chuo Kikuu cha Ngaoundéré",
+                "abomey": "Chuo Kikuu cha Abomey-Calavi",
+                "dschang": "Chuo Kikuu cha Dschang",
+                "zwickau": "Chuo Kikuu cha Sayansi Tumizi cha Zwickau",
+                "mohammed5": "Chuo Kikuu cha Mohammed V cha Rabat",
+                "poitiers": "Chuo Kikuu cha Poitiers",
+                "lorraine": "Chuo Kikuu cha Lorraine",
+                "bourgogne": "Chuo Kikuu cha Bourgogne-Europe",
+                "avignon": "Chuo Kikuu cha Avignon",
+                "katende": "Mwanzilishi mwenza na Mshirika Mkuu wa Katende, Ssempebwa Advocates",
+                "ceu": "Universidad CEU San Pablo",
+                "zongo": "Chuo Kikuu cha Norbert Zongo",
+                "uqam": "Chuo Kikuu cha Québec huko Montréal",
+                "pavia": "Chuo Kikuu cha Pavia",
+                "sankara": "Chuo Kikuu cha Thomas Sankara",
+                "yaounde2": "Chuo Kikuu cha Yaoundé II",
+                "douala": "Chuo Kikuu cha Douala",
+                "kurukanfuga": "Chuo Kikuu cha Kurukanfuga cha Bamako",
+                "sorbonnenord": "Chuo Kikuu cha Sorbonne Paris Nord",
+                "unchk": "Chuo Kikuu cha Kidijitali cha Cheikh Hamidou Kane",
+                "ealsoc": "Chama cha Wanasheria wa Afrika Mashariki",
+                "supremeKE": "Mahakama Kuu ya Kenya",
+                "cdiia": "Kituo cha Sheria ya Kimataifa na Ujumuishaji wa Afrika",
+                "vip": "Mtafiti Mshiriki, Maabara ya VIP, Chuo Kikuu cha Paris-Saclay",
+                "ater": "Mhadhiri-mtafiti wa muda (ATER)",
+                "chargee": "Mhadhiri",
+                "ensch": "Mhadhiri-mtafiti",
+                "maitreass": "Mhadhiri Msaidizi wa CAMES",
+                "chercheur": "Mtafiti",
+                "doctorant": "Mwanafunzi wa uzamivu",
+                "avocatParis": "Wakili katika Baa ya Paris",
+                "avocatNice": "Wakili katika Baa ya Nice",
+                "registrar": "Msajili Mkuu (Registrar)",
+                "dg": "Mkurugenzi Mkuu",
+                "consultant": "Mshauri na Mtaalamu wa Mifumo ya Biashara na Sera za Umma Linganishi"
+            },
 
             "rc-side-dernier-numero": "Toleo la Hivi Karibuni",
             "rc-side-explorer": "Chunguza",
@@ -1080,6 +1289,76 @@
             "rc-comite-scientifique-title": "اللجنة العلمية",
             "rc-comite-redaction-title": "هيئة التحرير",
             "rc-comite-president-label": "الرئيس:",
+            "rc-comite-membres-label": "الأعضاء",
+            "_titres": {
+                "Pr": "أ.د.",
+                "Pre": "أ.د.",
+                "Dr": "د.",
+                "Dre": "د.",
+                "M": "السيد"
+            },
+            "_pays": {
+                "co": "كولومبيا",
+                "fr": "فرنسا",
+                "tn": "تونس",
+                "cm": "الكاميرون",
+                "bj": "بنين",
+                "de": "ألمانيا",
+                "ma": "المغرب",
+                "ug": "أوغندا",
+                "es": "إسبانيا",
+                "bf": "بوركينا فاسو",
+                "ca": "كندا",
+                "it": "إيطاليا",
+                "ml": "مالي",
+                "ke": "كينيا",
+                "sn": "السنغال",
+                "tz": "تنزانيا"
+            },
+            "_details": {
+                "rosario": "جامعة ديل روزاريو",
+                "paris1": "جامعة باريس 1 بانتيون-السوربون",
+                "toulouse": "جامعة تولوز كابيتول",
+                "carthage": "جامعة قرطاج",
+                "cotedazur": "جامعة كوت دازور",
+                "rennes1": "جامعة رين 1",
+                "lyon3": "جامعة جان مولان ليون 3",
+                "ngaoundere": "جامعة نغاوندريه",
+                "abomey": "جامعة أبومي-كالافي",
+                "dschang": "جامعة دشانغ",
+                "zwickau": "جامعة تسفيكاو للعلوم التطبيقية",
+                "mohammed5": "جامعة محمد الخامس بالرباط",
+                "poitiers": "جامعة بواتييه",
+                "lorraine": "جامعة لورين",
+                "bourgogne": "جامعة بورغوني-أوروبا",
+                "avignon": "جامعة أفينيون",
+                "katende": "مؤسس مشارك وشريك أول في مكتب Katende, Ssempebwa Advocates",
+                "ceu": "جامعة سي إي يو سان بابلو",
+                "zongo": "جامعة نوربير زونغو",
+                "uqam": "جامعة كيبيك في مونتريال",
+                "pavia": "جامعة بافيا",
+                "sankara": "جامعة توماس سانكارا",
+                "yaounde2": "جامعة ياوندي الثانية",
+                "douala": "جامعة دوالا",
+                "kurukanfuga": "جامعة كوروكانفوغا في باماكو",
+                "sorbonnenord": "جامعة السوربون باريس الشمال",
+                "unchk": "جامعة الشيخ حامدو كان الرقمية",
+                "ealsoc": "جمعية القانون لشرق أفريقيا",
+                "supremeKE": "المحكمة العليا في كينيا",
+                "cdiia": "مركز القانون الدولي والاندماج الأفريقي",
+                "vip": "باحث مشارك بمختبر VIP، جامعة باريس-ساكلاي",
+                "ater": "أستاذ مساعد باحث مؤقت (ATER)",
+                "chargee": "محاضِرة",
+                "ensch": "أستاذ باحث",
+                "maitreass": "أستاذ مساعد (CAMES)",
+                "chercheur": "باحث",
+                "doctorant": "طالب دكتوراه",
+                "avocatParis": "محامٍ لدى نقابة محامي باريس",
+                "avocatNice": "محامٍ لدى نقابة محامي نيس",
+                "registrar": "المسجِّل (Registrar)",
+                "dg": "المدير العام",
+                "consultant": "مستشار ومتخصص في النظم التجارية والسياسات العامة المقارنة"
+            },
 
             "rc-side-dernier-numero": "العدد الأخير",
             "rc-side-explorer": "استكشاف",
@@ -1110,6 +1389,430 @@
         }
     };
 
+    // ---- Membres des comités (noms propres identiques dans les 4 langues ;
+    //      titres, fonctions, institutions et pays sont traduits via rqDict[lang]._titres/_details/_pays)
+    // Format : [titre, prénom, NOM, [clés _details], clé _pays]
+    var rqMembers = {
+        "sci": [
+            [
+                "Pr",
+                "Ricardo",
+                "ABELLO-GALVIS",
+                [
+                    "rosario"
+                ],
+                "co"
+            ],
+            [
+                "Pr",
+                "Jean-François",
+                "AKANDJI-KOMBÉ",
+                [
+                    "paris1"
+                ],
+                "fr"
+            ],
+            [
+                "Pr",
+                "Joël",
+                "ANDRIANTSIMBAZOVINA",
+                [
+                    "toulouse"
+                ],
+                "fr"
+            ],
+            [
+                "Pr",
+                "Rafaâ",
+                "BEN ACHOUR",
+                [
+                    "carthage"
+                ],
+                "tn"
+            ],
+            [
+                "Pr",
+                "Jean-Sylvestre",
+                "BERGÉ",
+                [
+                    "cotedazur"
+                ],
+                "fr"
+            ],
+            [
+                "Pre",
+                "Brunessen",
+                "BERTRAND",
+                [
+                    "rennes1"
+                ],
+                "fr"
+            ],
+            [
+                "Pr",
+                "Jean Mermoz",
+                "BIKORO",
+                [
+                    "yaounde2"
+                ],
+                "cm"
+            ],
+            [
+                "Pre",
+                "Laurence",
+                "BURGORGUE-LARSEN",
+                [
+                    "paris1"
+                ],
+                "fr"
+            ],
+            [
+                "Pr",
+                "Éric",
+                "CARPANO",
+                [
+                    "lyon3"
+                ],
+                "fr"
+            ],
+            [
+                "Pr",
+                "Gaëtan Thierry",
+                "FOUMENA",
+                [
+                    "ngaoundere"
+                ],
+                "cm"
+            ],
+            [
+                "Pre",
+                "Dandi",
+                "GNAMOU-PETAUTON",
+                [
+                    "abomey"
+                ],
+                "bj"
+            ],
+            [
+                "Pr",
+                "Édouard",
+                "GNIMPIEBA TONNANG",
+                [
+                    "dschang"
+                ],
+                "cm"
+            ],
+            [
+                "Pr",
+                "Joachim",
+                "GRUBER",
+                [
+                    "zwickau"
+                ],
+                "de"
+            ],
+            [
+                "Pr",
+                "Ali",
+                "KAIROUANI",
+                [
+                    "mohammed5"
+                ],
+                "ma"
+            ],
+            [
+                "Pr",
+                "Philippe",
+                "LAGRANGE",
+                [
+                    "poitiers"
+                ],
+                "fr"
+            ],
+            [
+                "Pr",
+                "Léonard",
+                "MATALA-TALA",
+                [
+                    "lorraine"
+                ],
+                "fr"
+            ],
+            [
+                "Pr",
+                "Raphaël",
+                "MAUREL",
+                [
+                    "bourgogne"
+                ],
+                "fr"
+            ],
+            [
+                "Pr",
+                "Samuel-Jacques",
+                "PRISO-ESSAWE",
+                [
+                    "avignon"
+                ],
+                "fr"
+            ],
+            [
+                "Pr",
+                "Frederick Edward",
+                "SSEMPEBWA",
+                [
+                    "katende"
+                ],
+                "ug"
+            ],
+            [
+                "Pr",
+                "Allan Francis",
+                "TATHAM",
+                [
+                    "ceu"
+                ],
+                "es"
+            ],
+            [
+                "Pr",
+                "Robert",
+                "YOUGBARÉ",
+                [
+                    "zongo"
+                ],
+                "bf"
+            ],
+            [
+                "Pr",
+                "Ledy Rivas",
+                "ZANNOU",
+                [
+                    "uqam"
+                ],
+                "ca"
+            ],
+            [
+                "Pr",
+                "Jacques",
+                "ZILLER",
+                [
+                    "pavia"
+                ],
+                "it"
+            ],
+            [
+                "Pr",
+                "Louis Martial Relwendé",
+                "ZONGO",
+                [
+                    "sankara"
+                ],
+                "bf"
+            ]
+        ],
+        "red": [
+            [
+                "Dr",
+                "Benjamin",
+                "ALLAHAMNE MINDA",
+                [
+                    "ater",
+                    "lyon3"
+                ],
+                "fr"
+            ],
+            [
+                "Dre",
+                "Julie",
+                "BASAANE GNEBA",
+                [
+                    "chargee",
+                    "ngaoundere"
+                ],
+                "cm"
+            ],
+            [
+                "Dr",
+                "Guy-Bertrand",
+                "BESSONG À ZINTSEM",
+                [
+                    "douala"
+                ],
+                "cm"
+            ],
+            [
+                "Dr",
+                "Ilo Allaye",
+                "DIALL",
+                [
+                    "ensch",
+                    "kurukanfuga"
+                ],
+                "ml"
+            ],
+            [
+                "Dr",
+                "John-Eric",
+                "DICKA",
+                [
+                    "avocatParis",
+                    "vip"
+                ],
+                "fr"
+            ],
+            [
+                "Dr",
+                "Arsène Chinois",
+                "ELLA NTOU’OU",
+                [
+                    "maitreass",
+                    "yaounde2"
+                ],
+                "cm"
+            ],
+            [
+                "Dr",
+                "Gilbert",
+                "VETINKPON KINGBE",
+                [
+                    "chercheur",
+                    "cdiia",
+                    "abomey"
+                ],
+                "bj"
+            ],
+            [
+                "Dr",
+                "Pierre-Claver",
+                "KAMGAING",
+                [
+                    "avocatNice",
+                    "ater",
+                    "sorbonnenord"
+                ],
+                "fr"
+            ],
+            [
+                "Dr",
+                "Stéphane",
+                "MOUGNOL A MOUGNOL",
+                [
+                    "maitreass",
+                    "yaounde2"
+                ],
+                "cm"
+            ],
+            [
+                "Dr",
+                "Youba",
+                "NIMAGA",
+                [
+                    "ensch",
+                    "kurukanfuga"
+                ],
+                "ml"
+            ],
+            [
+                "Dr",
+                "Priscah",
+                "NYOTAH",
+                [
+                    "registrar",
+                    "supremeKE"
+                ],
+                "ke"
+            ],
+            [
+                "Dr",
+                "Diachari",
+                "POUDIOUGO",
+                [
+                    "ensch",
+                    "kurukanfuga"
+                ],
+                "ml"
+            ],
+            [
+                "Dr",
+                "Mamadou",
+                "SAMB",
+                [
+                    "ensch",
+                    "unchk"
+                ],
+                "sn"
+            ],
+            [
+                "M",
+                "Spécial Valère",
+                "AFA’A",
+                [
+                    "doctorant",
+                    "yaounde2"
+                ],
+                "cm"
+            ],
+            [
+                "M",
+                "Fabrice",
+                "AMOUGOU",
+                [
+                    "doctorant",
+                    "bourgogne"
+                ],
+                "fr"
+            ],
+            [
+                "M",
+                "Danilo",
+                "DESIDERIO",
+                [
+                    "consultant"
+                ],
+                "ke"
+            ],
+            [
+                "M",
+                "Ulysse",
+                "LHERIAU",
+                [
+                    "doctorant",
+                    "bourgogne"
+                ],
+                "fr"
+            ],
+            [
+                "M",
+                "David",
+                "SIGANO",
+                [
+                    "dg",
+                    "ealsoc"
+                ],
+                "tz"
+            ]
+        ]
+    };
+
+    function rqRenderMembers(lang) {
+        var dict = rqDict[lang] || rqDict.fr;
+        function pick(group, key) {
+            return (dict[group] && dict[group][key]) || (rqDict.fr[group] && rqDict.fr[group][key]) || key;
+        }
+        [['rq-sci-members', rqMembers.sci], ['rq-red-members', rqMembers.red]].forEach(function (pair) {
+            var ul = document.getElementById(pair[0]);
+            if (!ul) return;
+            ul.innerHTML = pair[1].map(function (m) {
+                var txt = pick('_titres', m[0]) + ' <bdi>' + m[1] + ' ' + m[2] + '</bdi>';
+                var det = m[3].map(function (k) { return pick('_details', k); }).join(', ');
+                if (det) txt += ', ' + det;
+                txt += ' (' + pick('_pays', m[4]) + ')';
+                return '<li>' + txt + '</li>';
+            }).join('');
+        });
+    }
+
     function setLanguage(lang) {
         var dict = rqDict[lang] || rqDict.fr;
         document.querySelectorAll('[data-i18n]').forEach(function (el) {
@@ -1126,6 +1829,7 @@
         });
         document.documentElement.setAttribute('lang', lang);
         document.documentElement.setAttribute('dir', lang === 'ar' ? 'rtl' : 'ltr');
+        rqRenderMembers(lang);
     }
 
     document.addEventListener('DOMContentLoaded', function () {
