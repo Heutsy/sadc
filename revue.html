@@ -132,12 +132,6 @@
         }
 
         /* --- Historique / numéros --- */
-        .rq-history {
-            columns: 2;
-            column-gap: 40px;
-        }
-        @media (max-width: 700px) { .rq-history { columns: 1; } }
-
         .rq-year-block {
             break-inside: avoid;
             margin-bottom: 26px;
@@ -464,12 +458,22 @@
                         <div class="rq-history">
                             <div class="rq-year-block">
                                 <h4>2026</h4>
-                                <p class="rq-issue rq-thematic">
-                                    <a href="" data-i18n="rc-issue-title">Revue Africaine de Droit Communautaire (RADCom / AJCL)</a>
-                                </p>
+                                <div class="rq-doc-group">
+                                    <h4 data-i18n="rc-inaugural-title">Numéro inaugural (décembre 2026)</h4>
+                                    <div class="rq-doc-buttons">
+                                        <a class="btn btn-custom" href="/Docs/RADCom-AJCL-numero-inaugural-dec-2026.pdf" download data-i18n="rc-inaugural-btn">Télécharger le numéro</a>
+                                    </div>
+                                </div>
                             </div>
                             <div class="rq-year-block">
                                 <h4 data-i18n="rc-coming-soon-title">À venir</h4>
+                                <div class="rq-doc-group">
+                                    <h4 data-i18n="rc-call-title">Appel à contributions, Vol. 1, N° 1 : Le juge communautaire africain face à la résistance des États</h4>
+                                    <div class="rq-doc-buttons">
+                                        <a class="btn btn-custom" href="/Docs/Appel-contributions-RADCom-vol1-n1.pdf" download data-i18n="rc-doc-btn-fr">Télécharger (Français)</a>
+                                        <a class="btn btn-custom" href="/Docs/Call-for-proposals-AJCL-vol1-n1.pdf" download data-i18n="rc-doc-btn-en">Télécharger (English)</a>
+                                    </div>
+                                </div>
                                 <p class="rq-to-come" data-i18n="rc-coming-soon-text">Les prochains numéros seront publiés ici dès leur parution.</p>
                             </div>
                         </div>
@@ -565,7 +569,7 @@
                         <div class="rq-cover-card">
                             <img src="/logo-revue.png" alt="Couverture — RADCom / AJCL">
                             <div class="rq-cover-caption">
-                                <a href="" data-i18n="rc-issue-title">Revue Africaine de Droit Communautaire (RADCom / AJCL)</a>
+                                <a href="/Docs/RADCom-AJCL-numero-inaugural-dec-2026.pdf" download data-i18n="rc-issue-title">Revue Africaine de Droit Communautaire (RADCom / AJCL)</a>
                                 <div style="color:#aaa; margin-top:4px;" data-i18n="rc-issue-date">Date : 2026</div>
                             </div>
                         </div>
@@ -781,6 +785,9 @@
             "rc-issue-date": "Date : 2026",
             "rc-coming-soon-title": "À venir",
             "rc-coming-soon-text": "Les prochains numéros seront publiés ici dès leur parution.",
+            "rc-inaugural-title": "Numéro inaugural (décembre 2026)",
+            "rc-inaugural-btn": "Télécharger le numéro",
+            "rc-call-title": "Appel à contributions, Vol. 1, N° 1 : Le juge communautaire africain face à la résistance des États",
 
             "rc-doc-intro": "Documents de référence pour les auteurs, évaluateurs et lecteurs de la RADCom / AJCL.",
             "rc-doc-titlepage": "Page de titre séparée",
@@ -945,6 +952,9 @@
             "rc-issue-date": "Date: 2026",
             "rc-coming-soon-title": "Coming soon",
             "rc-coming-soon-text": "Future issues will be published here as soon as they are released.",
+            "rc-inaugural-title": "Inaugural issue (December 2026)",
+            "rc-inaugural-btn": "Download the issue",
+            "rc-call-title": "Call for proposals, Vol. 1, No. 1: The African community judge facing State resistance",
 
             "rc-doc-intro": "Reference documents for authors, reviewers and readers of the RADCom / AJCL.",
             "rc-doc-titlepage": "Separate title page",
@@ -1109,6 +1119,9 @@
             "rc-issue-date": "Tarehe: 2026",
             "rc-coming-soon-title": "Zinazokuja",
             "rc-coming-soon-text": "Matoleo yajayo yatachapishwa hapa mara tu yanapotolewa.",
+            "rc-inaugural-title": "Toleo la uzinduzi (Desemba 2026)",
+            "rc-inaugural-btn": "Pakua toleo",
+            "rc-call-title": "Wito wa michango, Juz. 1, Na. 1: Jaji wa jumuiya wa Afrika mbele ya upinzani wa Mataifa",
 
             "rc-doc-intro": "Nyaraka za marejeo kwa waandishi, wakaguzi na wasomaji wa RADCom / AJCL.",
             "rc-doc-titlepage": "Ukurasa wa jina tofauti",
@@ -1273,6 +1286,9 @@
             "rc-issue-date": "التاريخ: 2026",
             "rc-coming-soon-title": "قريبًا",
             "rc-coming-soon-text": "ستُنشر الأعداد القادمة هنا فور صدورها.",
+            "rc-inaugural-title": "العدد الافتتاحي (ديسمبر 2026)",
+            "rc-inaugural-btn": "تحميل العدد",
+            "rc-call-title": "دعوة للمساهمة، المجلد 1، العدد 1: القاضي المجتمعي الأفريقي في مواجهة مقاومة الدول",
 
             "rc-doc-intro": "وثائق مرجعية للمؤلفين والمقيّمين وقراء RADCom / AJCL.",
             "rc-doc-titlepage": "صفحة العنوان المنفصلة",
